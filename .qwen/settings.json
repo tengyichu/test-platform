@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(.venv\\scripts\\pip *)",
+      "Bash(timeout *)",
+      "Bash(type *)",
+      "Bash(.venv\\scripts\\python *)"
+    ]
+  },
+  "$version": 4
+}
